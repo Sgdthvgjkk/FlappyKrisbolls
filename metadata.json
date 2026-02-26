@@ -1,0 +1,5 @@
+{
+  "name": "Royal Flappy Bird",
+  "description": "A Flappy Bird game featuring a royal character. Tap to fly and avoid the obstacles!",
+  "requestFramePermissions": []
+}
